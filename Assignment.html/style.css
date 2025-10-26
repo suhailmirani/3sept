@@ -1,0 +1,109 @@
+body{
+background-color: ;
+
+text-align: center;
+
+
+
+h1{
+    color: rgb(36, 36, 199);
+    text-align: center;
+}
+
+p{
+    color: purple;
+    text-align: center;
+}
+ 
+h2{
+    color: green;
+    text-align: center;
+
+    
+}
+
+}
+
+table {
+    border-collapse: collapse ;
+    margin: 20px auto;
+}
+
+table , th , td {
+    border: 1px solid black;
+    padding: 5px 10px ;
+}
+
+form{
+    border: 1px solid black;
+    width: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+
+form input, form textarea {
+    width: 90%;
+    margin-top: 5px;
+}
+
+form button {
+    display: block;
+    margin: 10px auto;
+    padding: 5px 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+h3 {
+    color: green;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
